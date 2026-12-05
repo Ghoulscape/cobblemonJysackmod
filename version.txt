@@ -1,0 +1,3 @@
+0.2.1-BETA
+https://github.com/Ghoulscape/cobblemonJysackmod/releases/latest
+Ventana nueva y arreglos de géneros
